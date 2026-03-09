@@ -1,0 +1,10 @@
+docker run -d \
+  --name merchant-profile-db \
+  -e POSTGRES_DB=merchant-profile-db \
+  -e POSTGRES_USER=alertuser \
+  -e POSTGRES_PASSWORD=Password@123 \
+  -p 5434:5432 \
+  postgres:latest
+
+
+  -v pgdata_merchant:/var/lib/postgresql/data \
